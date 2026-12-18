@@ -1,5 +1,5 @@
 # ---- Build stage ----
-FROM golang:1.27-alpine@sha256:b8c9b82affbbb82a020bbcf998dad2ba9516944ac7e883524642a481a9505e9c AS builder
+FROM golang:1.28rc1-alpine@sha256:91431c84f31bfbea96307fcd490cf224945340b21eebf4cae8b8d1a83fd557cf AS builder
 
 ARG APP_VERSION="dev"
 WORKDIR /app
